@@ -1,0 +1,143 @@
+Create a complete full-stack web application called "EcoPoints" using React + Node.js + Express + MongoDB (or any built-in database if needed).
+
+🌍 Project Concept:
+EcoPoints is an advanced environmental web platform that helps users recycle and earn eco-points.  
+The goal is to encourage community participation in recycling and smart waste management by converting materials (like iron, paper, plastic) into environmental points.
+
+The platform must be modern, secure, and support both Arabic and English.
+
+---
+
+🔐 System Structure:
+There are 3 user types with different dashboards and permissions:
+1. Admin
+2. Worker (collector)
+3. Normal User
+
+---
+
+🧩 Database Collections (MongoDB or built-in DB):
+- **users**: { id, name, email, password, role [admin, worker, user], language, points, createdAt }
+- **materials**: { id, type, image, description, pricePerKg }
+- **requests**: { id, userId, materialType, weight, address, status [pending, in progress, completed], assignedWorker, createdAt }
+- **storeItems**: { id, itemName, image, description, price, category, stock }
+- **orders**: { id, userId, storeItemId, quantity, status, createdAt }
+
+---
+
+💻 **User Roles & Permissions**
+
+### 1. Normal User:
+- Can register and log in.
+- Can switch site language (Arabic / English).
+- Can add recyclable materials through a form (type, weight, image, address).
+- Sees estimated eco points for each type before submitting.
+- Has a “Submit what you have” button to upload materials he wants to recycle.
+- Has a **Store** section (Eco Shop) that includes eco products like baskets, bins, or eco gear.
+- Can add products to the **Basket** (not for payment, only for browsing or future intent).
+- Has a profile page that shows:
+  - Name, email, total points earned.
+  - List of materials submitted.
+  - Store basket items.
+- Receives eco-points when a worker completes the collection.
+
+---
+
+### 2. Worker:
+- Logs in using his worker account.
+- Sees all nearby or assigned recycling requests.
+- Can mark each request as:
+  - “In progress” when on the way.
+  - “Completed” after collecting.
+- Once marked “Completed”, the user automatically gets eco-points based on weight and material type.
+- Dashboard shows number of tasks done, points distributed, and performance summary.
+
+---
+
+### 3. Admin:
+- Can log in to admin dashboard.
+- Full control over:
+  - Users (add, edit, delete, assign role).
+  - Workers (create new accounts, assign collection tasks).
+  - Materials (add/edit types, set price per kg and points value).
+  - Store items (add/edit eco tools like baskets or bins).
+  - View overall statistics:
+    - Total users
+    - Total materials collected
+    - Points distributed
+    - Active workers
+- Can change language default.
+- Can monitor real-time activities (collection requests & store interactions).
+
+---
+
+🛒 **Store System:**
+- Non-commercial eco store.
+- Contains eco products (e.g., steel recycling bins, paper bins, reusable tools).
+- Each item shows image, description, and eco price.
+- User can add to basket (not for payment).
+- A “Your Basket” page lists selected items.
+- “Submit what you have” button lets users upload what they want to recycle for earning points.
+
+---
+
+⚙️ **Functionality Summary:**
+1. Role-based authentication using JWT or sessions.
+2. Passwords are hashed securely.
+3. RESTful API routes for:
+   - /auth (login, register)
+   - /users (get, update, delete)
+   - /materials (CRUD)
+   - /requests (CRUD + status updates)
+   - /store (CRUD)
+   - /orders (for basket operations)
+4. Auto points calculation: (weight * materialPointValue)
+5. Dashboard analytics for admin.
+6. Notifications for users when collection is complete.
+7. Responsive modern design using TailwindCSS or Bootstrap.
+8. Language toggle button (Arabic / English) with JSON translation files.
+9. Green, gray, and white theme — minimal and eco-friendly design.
+
+---
+
+🎨 **UI Details:**
+- Navbar:
+  - Logo “EcoPoints”
+  - Store
+  - My Account
+  - Language Toggle
+  - Login/Logout
+- Hero section with short description: “Recycle. Earn. Change the planet.”
+- Sections:
+  - “How it Works”
+  - “Materials We Collect”
+  - “Eco Store”
+  - “Leaderboard” (optional for gamification)
+- Footer with contact info and eco awareness message.
+
+---
+
+🔒 **Security:**
+- Hashed passwords.
+- Role-based route protection.
+- Data validation on all inputs.
+
+---
+
+🚀 **Deployment:**
+- Frontend (React) hosted on Replit or Vercel.
+- Backend (Node.js + Express) hosted on Replit server.
+- Database: MongoDB Atlas or Replit Database.
+- Responsive for mobile & touch devices.
+
+---
+
+🎯 **Goal:**
+A fully functional eco-recycling platform that combines:
+✅ Environmental awareness  
+✅ Technology  
+✅ Gamification (points & rewards)  
+✅ Simplicity and scalability  
+
+This website should look and work like a real-world product, not a demo.
+Generate the entire code structure and setup (frontend + backend + database connections + routing + basic UI) automatically.

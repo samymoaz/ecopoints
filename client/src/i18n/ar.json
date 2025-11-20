@@ -1,0 +1,109 @@
+{
+  "nav": {
+    "logo": "إيكو بوينتس",
+    "store": "المتجر",
+    "myAccount": "حسابي",
+    "admin": "لوحة الإدارة",
+    "worker": "لوحة العامل",
+    "login": "تسجيل الدخول",
+    "logout": "تسجيل الخروج"
+  },
+  "hero": {
+    "title": "إعادة التدوير. الكسب. تغيير الكوكب.",
+    "subtitle": "انضم إلى آلاف المحاربين البيئيين في تحويل النفايات إلى نقاط بيئية قيمة",
+    "description": "يساعدك إيكو بوينتس على إعادة تدوير المواد مثل الحديد والورق والبلاستيك مع كسب النقاط. معاً، نبني مستقبلاً مستداماً من خلال الإدارة الذكية للنفايات.",
+    "getStarted": "ابدأ الآن",
+    "learnMore": "اعرف المزيد",
+    "trustBadge": "انضم إلى أكثر من 10,000 محارب بيئي"
+  },
+  "howItWorks": {
+    "title": "كيف يعمل",
+    "step1Title": "قدم المواد",
+    "step1Desc": "قم بتحميل تفاصيل المواد القابلة لإعادة التدوير التي تريد جمعها",
+    "step2Title": "العامل يجمع",
+    "step2Desc": "عامل معتمد يلتقط موادك من عنوانك",
+    "step3Title": "اكسب النقاط",
+    "step3Desc": "احصل على النقاط البيئية تلقائياً عند اكتمال الجمع"
+  },
+  "materials": {
+    "title": "المواد التي نجمعها",
+    "viewAll": "عرض جميع المواد"
+  },
+  "store": {
+    "title": "المتجر البيئي",
+    "subtitle": "تصفح المنتجات والأدوات الصديقة للبيئة",
+    "addToBasket": "أضف إلى السلة",
+    "viewBasket": "عرض السلة",
+    "points": "نقاط",
+    "inStock": "متوفر",
+    "outOfStock": "غير متوفر"
+  },
+  "dashboard": {
+    "welcome": "مرحباً بعودتك",
+    "totalPoints": "مجموع النقاط",
+    "materialsSubmitted": "المواد المقدمة",
+    "pendingRequests": "الطلبات المعلقة",
+    "completedRequests": "مكتمل"
+  },
+  "admin": {
+    "title": "لوحة الإدارة",
+    "totalUsers": "مجموع المستخدمين",
+    "totalMaterials": "المواد المجمعة",
+    "pointsDistributed": "النقاط الموزعة",
+    "activeWorkers": "العمال النشطون",
+    "manageUsers": "إدارة المستخدمين",
+    "manageMaterials": "إدارة المواد",
+    "manageStore": "إدارة المتجر",
+    "viewRequests": "عرض جميع الطلبات"
+  },
+  "worker": {
+    "title": "لوحة العامل",
+    "pending": "معلق",
+    "inProgress": "قيد التنفيذ",
+    "completed": "مكتمل",
+    "acceptRequest": "قبول الطلب",
+    "markInProgress": "وضع علامة قيد التنفيذ",
+    "markCompleted": "وضع علامة مكتمل",
+    "tasksCompleted": "المهام المكتملة",
+    "pointsDistributed": "النقاط الموزعة"
+  },
+  "submitMaterial": {
+    "title": "تقديم مواد لإعادة التدوير",
+    "materialType": "نوع المادة",
+    "weight": "الوزن (كجم)",
+    "address": "عنوان الاستلام",
+    "uploadImage": "تحميل صورة",
+    "submit": "إرسال الطلب",
+    "estimatedPoints": "النقاط المقدرة",
+    "preview": "معاينة"
+  },
+  "profile": {
+    "title": "ملفي الشخصي",
+    "points": "النقاط البيئية",
+    "submissions": "طلباتي",
+    "basket": "سلتي",
+    "history": "السجل"
+  },
+  "common": {
+    "loading": "جاري التحميل...",
+    "error": "خطأ",
+    "success": "نجاح",
+    "cancel": "إلغاء",
+    "save": "حفظ",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "add": "إضافة",
+    "search": "بحث",
+    "filter": "تصفية",
+    "status": "الحالة",
+    "date": "التاريخ",
+    "actions": "الإجراءات"
+  },
+  "footer": {
+    "tagline": "بناء مستقبل مستدام معاً",
+    "contact": "اتصل بنا",
+    "about": "حول",
+    "privacy": "سياسة الخصوصية",
+    "terms": "شروط الخدمة"
+  }
+}

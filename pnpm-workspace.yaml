@@ -1,0 +1,6 @@
+ignoredBuiltDependencies:
+  - bufferutil
+  - esbuild
+
+onlyBuiltDependencies:
+  - bcrypt

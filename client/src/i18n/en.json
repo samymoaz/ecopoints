@@ -1,0 +1,109 @@
+{
+  "nav": {
+    "logo": "EcoPoints",
+    "store": "Store",
+    "myAccount": "My Account",
+    "admin": "Admin",
+    "worker": "Worker Dashboard",
+    "login": "Login",
+    "logout": "Logout"
+  },
+  "hero": {
+    "title": "Recycle. Earn. Change the planet.",
+    "subtitle": "Join thousands of eco-warriors transforming waste into valuable eco-points",
+    "description": "EcoPoints helps you recycle materials like iron, paper, and plastic while earning points. Together, we're building a sustainable future through smart waste management.",
+    "getStarted": "Get Started",
+    "learnMore": "Learn More",
+    "trustBadge": "Join 10,000+ eco-warriors"
+  },
+  "howItWorks": {
+    "title": "How It Works",
+    "step1Title": "Submit Materials",
+    "step1Desc": "Upload details of recyclable materials you want to collect",
+    "step2Title": "Worker Collects",
+    "step2Desc": "A verified worker picks up your materials at your address",
+    "step3Title": "Earn Points",
+    "step3Desc": "Receive eco-points automatically when collection is completed"
+  },
+  "materials": {
+    "title": "Materials We Collect",
+    "viewAll": "View All Materials"
+  },
+  "store": {
+    "title": "Eco Store",
+    "subtitle": "Browse eco-friendly products and tools",
+    "addToBasket": "Add to Basket",
+    "viewBasket": "View Basket",
+    "points": "points",
+    "inStock": "In Stock",
+    "outOfStock": "Out of Stock"
+  },
+  "dashboard": {
+    "welcome": "Welcome back",
+    "totalPoints": "Total Points",
+    "materialsSubmitted": "Materials Submitted",
+    "pendingRequests": "Pending Requests",
+    "completedRequests": "Completed"
+  },
+  "admin": {
+    "title": "Admin Dashboard",
+    "totalUsers": "Total Users",
+    "totalMaterials": "Materials Collected",
+    "pointsDistributed": "Points Distributed",
+    "activeWorkers": "Active Workers",
+    "manageUsers": "Manage Users",
+    "manageMaterials": "Manage Materials",
+    "manageStore": "Manage Store",
+    "viewRequests": "View All Requests"
+  },
+  "worker": {
+    "title": "Worker Dashboard",
+    "pending": "Pending",
+    "inProgress": "In Progress",
+    "completed": "Completed",
+    "acceptRequest": "Accept Request",
+    "markInProgress": "Mark In Progress",
+    "markCompleted": "Mark Completed",
+    "tasksCompleted": "Tasks Completed",
+    "pointsDistributed": "Points Distributed"
+  },
+  "submitMaterial": {
+    "title": "Submit Material for Recycling",
+    "materialType": "Material Type",
+    "weight": "Weight (kg)",
+    "address": "Pickup Address",
+    "uploadImage": "Upload Image",
+    "submit": "Submit Request",
+    "estimatedPoints": "Estimated Points",
+    "preview": "Preview"
+  },
+  "profile": {
+    "title": "My Profile",
+    "points": "Eco Points",
+    "submissions": "My Submissions",
+    "basket": "My Basket",
+    "history": "History"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "add": "Add",
+    "search": "Search",
+    "filter": "Filter",
+    "status": "Status",
+    "date": "Date",
+    "actions": "Actions"
+  },
+  "footer": {
+    "tagline": "Building a sustainable future together",
+    "contact": "Contact Us",
+    "about": "About",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service"
+  }
+}

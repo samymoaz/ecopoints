@@ -1,0 +1,3 @@
+nohup: ignoring input
+10:53:49 AM [express] Server running at http://127.0.0.1:5000
+10:53:53 AM [vite] Pre-transform error: Failed to load url /src/main.tsx?v=z6Urua2r3Q5Gep1jL6Ejo (resolved id: /src/main.tsx?v=z6Urua2r3Q5Gep1jL6Ejo). Does the file exist?
