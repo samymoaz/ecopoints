@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: ecopoints-backend
+    env: node
+    plan: free
+    buildCommand: pnpm install && pnpm run build
+    startCommand: pnpm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase:
+          name: ecopoints-db
+          property: connectionString
+    healthCheckPath: /
+    autoDeploy: true
+
+databases:
+  - name: ecopoints-db
+    engine: postgres
+    plan: free
